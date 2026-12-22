@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jagadish-ai-pharma-true-copy-alcoa-lab"
+version = "0.1.0"
+description = "Executable true-copy, ALCOA+, destroy-original, and batch-completeness checks on fictional NorthHarvest Biologics records. Offline, standard library only."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
